@@ -1,0 +1,145 @@
+---
+title: Configuration Options
+description: Customize Huysmaslom228 to fit your team's needs, including themes, integrations, and advanced settings.
+---
+
+## Overview
+
+Configure Huysmaslom228 to match your branding and workflows. You access settings through the dashboard or configuration files. Start by selecting your preferred method: UI dashboard for quick changes or JSON/YAML files for version control.
+
+<Columns cols={3}>
+  <Card title="Themes" icon="palette" href="#theme-customization">
+    Apply custom colors and fonts.
+  </Card>
+  <Card title="Integrations" icon="plug" href="#integration-setup">
+    Connect Slack, GitHub, and more.
+  </Card>
+  <Card title="Permissions" icon="shield" href="#user-permissions">
+    Control access levels.
+  </Card>
+</Columns>
+
+## Theme Customization
+
+Tailor the interface with your brand colors, starting with the primary blue `#3B82F6`.
+
+<Steps>
+  <Step title="Edit Config File" icon="edit-3">
+    Open your `huysmaslom228.config.json`.
+  </Step>
+  <Step title="Set Colors" icon="palette">
+    Update the `theme` object.
+  </Step>
+  <Step title="Apply Changes" icon="refresh-cw">
+    Restart the app or run `huysmaslom reload`.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="JSON,YAML">
+  ```json
+  {
+    "theme": {
+      "primary": "#3B82F6",
+      "secondary": "#1E40AF",
+      "fontFamily": "Inter, sans-serif"
+    }
+  }
+  ```
+  ```yaml
+  theme:
+    primary: "#3B82F6"
+    secondary: "#1E40AF"
+    fontFamily: "Inter, sans-serif"
+  ```
+</CodeGroup>
+
+<Callout kind="tip">
+  Test themes in preview mode before deploying to avoid layout shifts.
+</Callout>
+
+## Integration Setup
+
+Connect external services for notifications and data sync. Use the dashboard or config file.
+
+<Tabs>
+  <Tab title="Slack" icon="message-circle">
+    Generate a webhook URL from Slack and add it here.
+
+    ```json
+    {
+      "integrations": {
+        "slack": {
+          "webhookUrl": "https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX"
+        }
+      }
+    }
+    ```
+
+    <Callout kind="info">
+      Enable channel-specific notifications in Slack app settings.
+    </Callout>
+  </Tab>
+  <Tab title="GitHub" icon="github">
+    Authorize with OAuth token.
+
+    ```json
+    {
+      "integrations": {
+        "github": {
+          "token": "ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "repo": "your-org/your-repo"
+        }
+      }
+    }
+    ```
+  </Tab>
+</Tabs>
+
+## User Permissions
+
+Define roles to manage access. Admins handle all settings, while viewers read-only.
+
+| Role       | View Docs | Edit Config | Manage Users | Export Data |
+|------------|-----------|-------------|--------------|-------------|
+| Admin     | ✅        | ✅          | ✅           | ✅          |
+| Editor    | ✅        | ✅          | ❌           | ✅          |
+| Viewer    | ✅        | ❌          | ❌           | ❌          |
+
+<ExpandableGroup>
+  <Expandable title="Advanced Role Config" default-open="false">
+    Customize permissions in `permissions.json`:
+
+    ```json
+    {
+      "roles": {
+        "editor": {
+          "allow": ["view", "edit-config", "export"],
+          "deny": ["manage-users"]
+        }
+      }
+    }
+    ```
+
+    Restart after changes.
+  </Expandable>
+</ExpandableGroup>
+
+## Export Options
+
+Export data in multiple formats for reporting.
+
+<CodeGroup tabs="CSV,PDF,JSON">
+  ```bash
+  huysmaslom export --format csv --output reports/monthly.csv
+  ```
+  ```bash
+  huysmaslom export --format pdf --output reports/monthly.pdf
+  ```
+  ```bash
+  huysmaslom export --format json --output reports/monthly.json
+  ```
+</CodeGroup>
+
+<Callout kind="success">
+  Exports include timestamps and user metadata for audit trails.
+</Callout>

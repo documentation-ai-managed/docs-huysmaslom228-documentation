@@ -1,0 +1,111 @@
+---
+title: Core Concepts
+description: Understand the fundamental features and architecture of Huysmaslom228 to build effective documentation workflows.
+---
+
+## Overview
+
+Huysmaslom228 provides a robust platform for creating and managing documentation sites using MDX. You structure your projects around modular components, diverse content types, real-time collaboration, and seamless version control. This architecture enables teams to build scalable docs workflows efficiently. Key concepts include project organization, content variety, team collaboration, and change tracking.
+
+<Columns cols={3}>
+  <Card title="Project Structure" icon="folder" href="#project-structure">
+    Organize files and components hierarchically.
+  </Card>
+  <Card title="Content Types" icon="file-text" href="#content-types">
+    Support MDX, components, and multimedia.
+  </Card>
+  <Card title="Collaboration" icon="users" href="#collaboration">
+    Enable real-time editing and reviews.
+  </Card>
+</Columns>
+
+## Project Structure
+
+Every Huysmaslom228 project follows a standardized directory layout for predictability and scalability. You place core files in `docs/`, components in `components/`, and configurations in `huysmaslom.config.js`. This setup supports rapid iteration and team onboarding.
+
+```mermaid
+graph TD
+    A[Root] --> B[docs/]
+    A --> C[components/]
+    A --> D[huysmaslom.config.js]
+    B --> E[concepts.mdx]
+    B --> F[api.mdx]
+    C --> G[Callout.tsx]
+    C --> H[Steps.tsx]
+```
+
+<Callout kind="info">
+  Customize your structure by editing `huysmaslom.config.js` with brand color `#3B82F6`.
+</Callout>
+
+## Content Types
+
+Huysmaslom228 supports multiple content formats to suit your documentation needs. Choose from static MDX pages, interactive components, and embedded media.
+
+<Tabs>
+  <Tab title="MDX Pages" icon="file">
+    Write prose-heavy guides using standard Markdown syntax enhanced with JSX components.
+  </Tab>
+  <Tab title="Components" icon="code">
+    Embed reusable UI elements like `<Callout>` or `<Steps>` directly in pages.
+  </Tab>
+  <Tab title="API Docs" icon="api">
+    Document endpoints with `<Request>` and `<Response>` for precise examples.
+  </Tab>
+</Tabs>
+
+| Type       | Use Case                  | Example                  |
+|------------|---------------------------|--------------------------|
+| MDX Pages  | Guides, tutorials         | concepts.mdx            |
+| Components | Interactive elements      | `<Steps>` workflows     |
+| API Docs   | Endpoint references       | `<ParamField>` params   |
+
+## Collaboration Tools
+
+Collaborate seamlessly with teammates using Huysmaslom228's built-in tools. You invite contributors, review changes in real-time, and resolve conflicts effortlessly.
+
+<Steps>
+  <Step title="Invite Team" icon="users">
+    Add members via the dashboard and assign roles like editor or viewer.
+  </Step>
+  <Step title="Real-Time Edits" icon="edit-3">
+    Use live cursors and inline comments during sessions.
+  </Step>
+  <Step title="Review Changes" icon="eye">
+    Approve or reject suggestions before merging.
+  </Step>
+</Steps>
+
+## Version Control
+
+Integrate Git directly into your workflow for robust version history. Huysmaslom228 syncs with repositories, enabling branch previews and automated deployments.
+
+<CodeGroup tabs="Git,CLI">
+  ```bash
+  git init
+  git add docs/
+  git commit -m "Add core concepts"
+  git push origin main
+  ```
+  ```bash
+  npx huysmaslom228 deploy --branch preview
+  npx huysmaslom228 preview --port 3000
+  ```
+</CodeGroup>
+
+<ExpandableGroup>
+  <Expandable title="Advanced Git Integration" default-open="false">
+    Configure webhooks in `huysmaslom.config.js` for CI/CD pipelines.
+
+    ```javascript
+    module.exports = {
+      git: {
+        repo: 'https://github.com/your-org/huysmaslom228-docs',
+        branch: 'main'
+      }
+    };
+    ```
+  </Expandable>
+</ExpandableGroup>
+
+These concepts form the foundation for building high-quality documentation sites with Huysmaslom228. Start by setting up your project structure, then explore content types to enrich your pages.

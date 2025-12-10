@@ -1,0 +1,132 @@
+---
+title: Quickstart Guide
+description: Get started with Huysmaslom228 in minutes, from account registration to creating your first documentation page.
+---
+
+## Overview
+
+Huysmaslom228 lets you build stunning documentation sites with MDX components and zero-configuration deployment. Follow these steps to set up your account, create a project, and publish your first page. You will be live in under 5 minutes.
+
+<Callout kind="tip">
+  New users get 14 days free trial with unlimited projects. No credit card required.
+</Callout>
+
+## Step 1: Register Your Account
+
+Sign up quickly using your preferred method.
+
+<Tabs>
+  <Tab title="Email" icon="mail">
+    Visit [huysmaslom228.com/register](https://huysmaslom228.com/register) and enter your email.
+    
+    1. Check your inbox for verification link.
+    2. Click to confirm and set password.
+  </Tab>
+  
+  <Tab title="GitHub" icon="github">
+    Click "Sign up with GitHub" on the registration page.
+    
+    Authorize Huysmaslom228 to access your repositories.
+  </Tab>
+  
+  <Tab title="Google" icon="google">
+    Select "Sign up with Google" for one-click access.
+  </Tab>
+</Tabs>
+
+## Step 2: Initial Setup
+
+After login, configure your workspace.
+
+<Steps>
+  <Step title="Verify Email" icon="check-circle">
+    Ensure your email is confirmed in account settings.
+  </Step>
+  
+  <Step title="Add Billing (Optional)" icon="credit-card">
+    Skip for trial, or add card for production usage.
+  </Step>
+  
+  <Step title="Set Brand Color" icon="palette">
+    Go to Settings > Branding and enter `#3B82F6`.
+  </Step>
+</Steps>
+
+## Create Your First Project
+
+Use the dashboard to start a new documentation site.
+
+1. Click **New Project** button.
+2. Enter project name: `my-docs`.
+3. Select template: **Blank MDX**.
+4. Click **Create**.
+
+Your project opens in the editor. Add your first page.
+
+<CodeGroup tabs="MDX,Markdown">
+  ```mdx
+  ---
+  title: Welcome
+  description: My first documentation page.
+  ---
+
+  ## Hello World
+
+  This is your Huysmaslom228 site!
+  ```
+  ```markdown
+  ---
+  title: Welcome
+  description: My first documentation page.
+  ---
+
+  ## Hello World
+
+  This is your Huysmaslom228 site!
+  ```
+</CodeGroup>
+
+Preview changes live in the right panel. Deploy with one click.
+
+<Callout kind="success">
+  Deployment is automatic. Your site URL: `https://my-docs.huysmaslom228.app`.
+</Callout>
+
+## Basic Navigation
+
+Explore key areas with these cards.
+
+<Columns cols={3}>
+  <Card title="Dashboard" icon="layout" href="/dashboard">
+    View all projects and analytics.
+  </Card>
+  
+  <Card title="Editor" icon="edit-3" href="/editor">
+    Build pages with MDX components.
+  </Card>
+  
+  <Card title="Settings" icon="settings" href="/settings">
+    Customize themes and integrations.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced: API Access" default-open="false">
+  Generate an API key from Settings > API.
+
+  ```bash
+  curl -H "Authorization: Bearer {YOUR_API_KEY}" \
+       https://api.huysmaslom228.com/v1/projects
+  ```
+
+  Replace `{YOUR_API_KEY}` with your token.
+</Expandable>
+
+## Next Steps
+
+Customize your site:
+
+- Add navigation in project settings.
+- Integrate search with built-in engine.
+- Connect custom domain.
+
+Your Huysmaslom228 documentation is now live! Explore components like `<Steps>` and `<Tabs>` to enhance pages.

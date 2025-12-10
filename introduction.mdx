@@ -1,0 +1,105 @@
+---
+title: Welcome to Huysmaslom228
+description: An overview of Huysmaslom228, a documentation platform designed to streamline content creation and management for teams.
+---
+
+## Overview
+
+Huysmaslom228 empowers teams to build, manage, and publish high-quality documentation with ease. You create interactive docs using familiar Markdown and MDX syntax, enhanced by powerful components like Cards, Steps, and Tabs. The platform handles versioning, search, and multi-language support automatically, so you focus on content.
+
+Whether you document APIs, user guides, or internal wikis, Huysmaslom228 scales with your needs. Teams at growing startups and enterprises use it to reduce documentation toil by 70%.
+
+## Key Benefits
+
+Huysmaslom228 delivers standout advantages for documentation workflows.
+
+<Columns cols={3}>
+  <Card title="Interactive Components" icon="components" href="/docs/components">
+    Embed Steps, Tabs, and Callouts directly in MDX for engaging guides.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="/docs/versioning">
+    Track changes with Git integration and semantic releases.
+  </Card>
+  <Card title="SEO Optimized" icon="search" href="/docs/seo">
+    Automatic sitemaps, meta tags, and fast rendering boost discoverability.
+  </Card>
+</Columns>
+
+## Who It's For
+
+Huysmaslom228 serves diverse teams building documentation.
+
+<Tabs>
+  <Tab title="Developers" icon="code">
+    Document APIs and SDKs with Request/Response components and code snippets.
+  </Tab>
+  <Tab title="Product Managers" icon="layout" href="/docs/product">
+    Create user guides and onboarding flows using Steps and Expandables.
+  </Tab>
+  <Tab title="Support Teams" icon="headphones">
+    Build knowledge bases with searchable FAQs and troubleshooting tabs.
+  </Tab>
+</Tabs>
+
+<Expandable title="Detailed Use Cases" default-open="false">
+  - **Startups**: Rapidly launch docs without DevOps overhead.
+  - **Enterprises**: Centralize knowledge across 100+ teams.
+  - **Open Source**: Host free docs with custom domains.
+</Expandable>
+
+## Quick Start
+
+Get up and running in minutes.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Sign up at [huysmaslom228.com](https://huysmaslom228.com) with your email.
+  </Step>
+  <Step title="Connect Repo" icon="git-commit">
+    Link your GitHub repo containing MDX files.
+  </Step>
+  <Step title="Publish Docs" icon="rocket">
+    Push changes to trigger automatic builds and deployments.
+  </Step>
+</Steps>
+
+Here's a sample MDX page integration:
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+// Embed docs widget
+import { DocsWidget } from '@huysmaslom228/widget';
+
+<DocsWidget siteId="your-site-id" theme="#3B82F6" />
+```
+
+```python
+# Python SDK example
+from huysmaslom import Client
+
+client = Client(api_key="your-api-key")
+docs = client.get_docs("project-slug")
+print(docs.url)
+```
+</CodeGroup>
+
+## Getting Support
+
+Need help? Start here.
+
+<Callout kind="info">
+  Join our Discord community for real-time assistance from the Huysmaslom228 team and users.
+</Callout>
+
+<Columns cols={2}>
+  <Card title="Documentation" icon="book-open" href="/docs" cta="Browse Docs">
+    Explore full guides and API references.
+  </Card>
+  <Card title="Contact Us" icon="mail" href="mailto:support@huysmaslom228.com" target="_blank" cta="Send Email">
+    Describe your issue for personalized support.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Check our [status page](https://status.huysmaslom228.com) for uptime and incidents.
+</Callout>

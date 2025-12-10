@@ -1,0 +1,130 @@
+---
+title: Changelog
+description: Track the latest updates, features, and improvements in Huysmaslom228 across versions.
+---
+
+## Recent Updates
+
+Stay current with Huysmaslom228 enhancements. You access the latest version through your dashboard or via the CLI tool. Review changes below to understand new capabilities and required actions.
+
+<Callout kind="info">
+  Subscribe to our RSS feed or join the Discord community to receive notifications about new releases.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration for shared documents
+- Introduced API rate limiting with customizable thresholds
+
+## Improvements
+
+- Enhanced search performance by `>40%` for large repositories
+- Optimized memory usage during document rendering
+
+## Bug Fixes
+
+- Fixed intermittent failures in webhook deliveries
+- Resolved issue with `{API_KEY}` validation on initial setup
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Support for custom themes with CSS variables
+- Integrated analytics dashboard for usage insights
+
+## Bug Fixes
+
+- Corrected rendering glitches on mobile devices
+- Patched security vulnerability in file upload handling (CVE-2024-5678)
+
+## Improvements
+
+- Streamlined onboarding flow with interactive tutorials
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+
+## Initial Release
+
+- Core document management API endpoints
+- User authentication with JWT tokens
+- Basic CLI for local development
+
+**Breaking Changes**
+
+- Updated default port from `3000` to `8080`
+
+</Update>
+
+## Upgrade Guide
+
+Follow these steps to upgrade Huysmaslom228 to the latest version. Test in a staging environment first.
+
+<Steps>
+  <Step title="Backup Data" icon="database">
+    Export your configurations and documents.
+
+    ```bash
+    huysmaslom228 export --all > backup.json
+    ```
+  </Step>
+  <Step title="Update Package" icon="download">
+    <Tabs>
+      <Tab title="npm" icon="package">
+        ```bash
+        npm update huysmaslom228@latest
+        ```
+      </Tab>
+      <Tab title="yarn" icon="package">
+        ```bash
+        yarn upgrade huysmaslom228@latest
+        ```
+      </Tab>
+    </Tabs>
+  </Step>
+  <Step title="Run Migrations" icon="settings">
+    <CodeGroup tabs="CLI,Docker">
+      ```bash
+      huysmaslom228 migrate --env production
+      ```
+      ```bash
+      docker compose exec app huysmaslom228 migrate
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Restart Service" icon="zap">
+    Restart your application server and verify endpoints.
+  </Step>
+</Steps>
+
+## Feature Highlights
+
+<Columns cols={3}>
+  <Card title="Real-time Collaboration" icon="users" href="/docs/collaboration">
+    Edit documents simultaneously with others.
+  </Card>
+  <Card title="Advanced Search" icon="search" href="/docs/search">
+    Query across `>1M` documents in `<100ms`.
+  </Card>
+  <Card title="Custom Analytics" icon="bar-chart-3" href="/docs/analytics">
+    Track usage with built-in dashboards.
+  </Card>
+</Columns>
+
+<Expandable title="Upcoming Features" default-open="false">
+
+## Planned for v1.3.0
+
+- AI-powered document summarization
+- Native mobile app support
+- Zero-downtime deployments
+
+Provide feedback on our GitHub repository to influence priorities.
+
+</Expandable>
